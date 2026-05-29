@@ -1,0 +1,55 @@
+{
+  "product_name": "Smartwatch Pro X",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "min_scene_duration": 2.5,
+  "voice": {
+    "enabled": true,
+    "lang": "id"
+  },
+  "music": {
+    "enabled": false,
+    "file": "assets/music.mp3",
+    "volume": 0.12
+  },
+  "brand": {
+    "primary_color": "#FE2C55",
+    "accent_color": "#25F4EE",
+    "text_color": "#FFFFFF"
+  },
+  "scenes": [
+    {
+      "image": "assets/product1.jpg",
+      "badge": "VIRAL",
+      "headline": "Smartwatch ini lagi VIRAL di TikTok!",
+      "subtext": "Baterai awet 7 hari, anti air",
+      "voiceover": "Smartwatch ini lagi viral banget di TikTok. Baterainya awet sampai tujuh hari dan tahan air.",
+      "effect": "zoom_in"
+    },
+    {
+      "image": "assets/product2.jpg",
+      "badge": "FITUR",
+      "headline": "Bisa pantau detak jantung & tidur",
+      "subtext": "Layar AMOLED super jernih",
+      "voiceover": "Bisa pantau detak jantung, kualitas tidur, dan layarnya AMOLED yang super jernih.",
+      "effect": "pan_left"
+    },
+    {
+      "image": "assets/product3.jpg",
+      "badge": "DISKON 50%",
+      "headline": "Cuma 299 ribu hari ini aja!",
+      "subtext": "Stok terbatas, buruan checkout",
+      "voiceover": "Dan hari ini cuma dua ratus sembilan puluh sembilan ribu. Stok terbatas ya!",
+      "effect": "zoom_in"
+    }
+  ],
+  "cta": {
+    "text": "Klik keranjang kuning sekarang!",
+    "subtext": "Link ada di bio & keranjang kuning",
+    "voiceover": "Yuk langsung checkout, klik keranjang kuning di bawah sekarang juga.",
+    "effect": "zoom_out"
+  }
+}

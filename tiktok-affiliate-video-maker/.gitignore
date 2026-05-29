@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Output & working files
+*.mp4
+demo*/
+my_project/
+.tavm_work/
+
+# OS
+.DS_Store
